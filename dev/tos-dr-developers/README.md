@@ -1,8 +1,4 @@
-# ToS;DR Developers
-
-## Goal
-
-These pages make it easier to integrate ToS;DR within your systems.
+# ToS;DR API
 
 ## Contents
 

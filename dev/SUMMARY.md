@@ -1,8 +1,6 @@
 # Table of contents
 
 * [Welcome!](README.md)
-* [Self-Hosting Phoenix](self-hosting-phoenix/README.md)
-  * [Useful SQL Queries](self-hosting-phoenix/useful-sql-queries.md)
 * [ToS;DR Developers](tos-dr-developers/README.md)
   * [RESTful API](tos-dr-developers/restful-api/README.md)
     * [Search API](tos-dr-developers/restful-api/search-api/README.md)
@@ -29,3 +27,4 @@
           kind: openapi
           spec: tosdr-api
     ```
+  * [Useful SQL Queries](self-hosting-phoenix/useful-sql-queries.md)
